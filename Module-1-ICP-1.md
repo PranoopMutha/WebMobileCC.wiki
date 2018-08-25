@@ -1,5 +1,6 @@
-Hello. This is Web, Mobile and Cloud Computing Class
+<b>Hello. This is Web, Mobile and Cloud Computing Class ICP1</b>
 
+<h3>Objective:</h3>
 write a report explaining what you did during the creation of the Git repository with screenshots included as images. 
 The page should contain 
 
@@ -11,6 +12,10 @@ The page should contain
 -- span elements - done
 -- at least four block - div,h1-h6,ol,ul,li,address,video
 -- inline elements - br,b,strong,i
+
+<b>WEB STORM INSTALLATION</b>
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/WebStorm.png)
 
 <br>
 <div id=d1 style="background-color:red;color:yellow;padding:20px;">
@@ -76,3 +81,35 @@ UMKC<br>
 5100 Rockhill Road<br>
 Kansas City, MO - 64111
 </address>
+
+<hr>
+<h3>Task 1 Outputs: </h3>
+
+<b>Video:</b>
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/video.png)
+
+<b> Elements </b>
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/elements.png)
+
+<hr>
+
+
+<h3>Task 2</h3>
+
+<p> Objective: Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google as shown in the below image </p>
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/google%20home%20page.png)
+
+<h3>Task 3</h3>
+
+<p> Objective: Draw the below ‘Tic Tac Toe’ game board using CSS elements with the help of table elements </p>
+
+<b>Tic-Tac-Toe Code:</b>
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/tictactoe.png)
+
+
+
