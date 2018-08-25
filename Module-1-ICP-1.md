@@ -28,31 +28,30 @@ The page should contain
 
 <p>Please follow the below steps in order for creation of Git Repository</p>
 
-
-
-
 <ol>
   <li>Open github.com in your local desktop and sign in. Create an account if you don't have it.</li>
   <br>
-  <a href="https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/GitHubHomePage.png" target="_blank"><img src="C:\Users\MuthaNagaVenkataSaty\Documents\GitHub\WebMobileCC\In Class Programming\ICP1\Documentation\GitHubHomePage.png" style="width:600px;height:400px"></img>
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/GitHubHomePage.png)
+
   <br>
   <li>Once you sign in, you will see <span><b>Create New Repository</b></span> button beside your name. Click on it.</li>
   <br>
-  <a href="https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Create%20New%20Repository.png" target="_blank"><img src="C:\Users\MuthaNagaVenkataSaty\Documents\GitHub\WebMobileCC\In Class Programming\ICP1\Documentation\Create New Repository.png" style="width:600px;height:400px"></img>
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Create%20New%20Repository.png)
+  
   <br>
   <li>Then you will be redirected to a new page where you need to give a name to your repository. Then click <span><b>Create New Repository</b></span> button</li>
-  <br>
-  <br>
-  <a href="https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Main%20Page.png" target="_blank"><img src="C:\Users\MuthaNagaVenkataSaty\Documents\GitHub\WebMobileCC\In Class Programming\ICP1\Documentation\Main Page.png" style="width:600px;height:400px"></img>
-  <br>
-  <a href="https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Cloning%20to%20Desktop.png" target="_blank"><img src="C:\Users\MuthaNagaVenkataSaty\Documents\GitHub\WebMobileCC\In Class Programming\ICP1\Documentation\Cloning to Desktop.png" style="width:600px;height:400px"></img>
-  <br>
-  <a href="https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Local%20Repository.png" target="_blank"><img src="C:\Users\MuthaNagaVenkataSaty\Documents\GitHub\WebMobileCC\In Class Programming\ICP1\Documentation\Local Repository.png" style="width:600px;height:400px"></img>
-  <br>
-  <br>
-  <br>
-  <a href="https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Folders.png" target="_blank"><img src="C:\Users\MuthaNagaVenkataSaty\Documents\GitHub\WebMobileCC\In Class Programming\ICP1\Documentation\Folders.png" style="width:600px;height:400px"></img>
-</ol>
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Main%20Page.png)
+<br>
+<br>
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Cloning%20to%20Desktop.png)
+<br>
+<br>
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Local%20Repository.png)
+<br>
+<br>
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Folders.png)
+  </ol>
 
 <p><i><b>Points to remember<b></i></p>
 
