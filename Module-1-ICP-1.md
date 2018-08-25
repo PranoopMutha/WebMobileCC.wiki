@@ -31,11 +31,13 @@ The page should contain
 <ol>
   <li>Open github.com in your local desktop and sign in. Create an account if you don't have it.</li>
   <br>
+
 ![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/GitHubHomePage.png)
 
   <br>
   <li>Once you sign in, you will see <span><b>Create New Repository</b></span> button beside your name. Click on it.</li>
   <br>
+
 ![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/Create%20New%20Repository.png)
   
   <br>
