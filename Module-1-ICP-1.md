@@ -107,8 +107,9 @@ Kansas City, MO - 64111
 <p> Objective: Draw the below ‘Tic Tac Toe’ game board using CSS elements with the help of table elements </p>
 
 <b>Tic-Tac-Toe Code:</b>
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/tictac%20toe%20code.png)
 
-
+<b>Tic Tac Toe Output:</b>
 ![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/tictactoe.png)
 
 
