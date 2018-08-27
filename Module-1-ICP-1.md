@@ -100,6 +100,11 @@ Kansas City, MO - 64111
 
 <p> Objective: Add the notifications icon and your image in the corner of the page and the recently opened tabs below the search bars of Google as shown in the below image </p>
 
+<p> For this task, I added a couple of lines to the source code with my profile pic and notifications icon from my local system. I deleted the Sign In button which was an easy modification to do. I also added some style to the image to match the images with the other icons in the navigation bar.</p>
+
+<h3>Task 2 Code:</h3>
+
+
 ![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/google%20home%20page.png)
 
 <h3>Task 3</h3>
