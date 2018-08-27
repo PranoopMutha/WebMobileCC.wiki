@@ -104,6 +104,7 @@ Kansas City, MO - 64111
 
 <h3>Task 2 Code:</h3>
 
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/task%202%20code.png)
 
 ![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/ICP1/Documentation/google%20home%20page.png)
 
