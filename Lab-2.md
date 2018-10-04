@@ -35,7 +35,7 @@ Team 6:
 
 <br>
 
-<p> The code for grid is as follows: </p>
+**<p> The code for grid is as follows: </p>**
 
 <p>So , the grid is basically a table with less border (almost no border on the outside). Whenever we increase the grid size, the size of the tables also increases, which is indirectly adding rows and columns to the table, which is being displayed in the below two images. </p>
 
