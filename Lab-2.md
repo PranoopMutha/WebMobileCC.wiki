@@ -64,5 +64,42 @@ Team 6:
 
 ![](https://github.com/PranoopMutha/WebMobileCC/blob/master/Lab%20Assignments/Lab%202/Documentation/TicTacToe/draw.png)
 
+<hr>
+<hr>
+
+**Objective 2:**
+
+<p>Create an application which will display the desired videos based on the keywords entered by the user in the search tab. </p>
+
+<p> For this, we have used **YouTube API**. The API key generation is as follows: </p>
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/Lab%20Assignments/Lab%202/Documentation/YouTube/Api%20key%20generation-Youtube.png)
+<br>
+
+**Code for calling API:**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/Lab%20Assignments/Lab%202/Documentation/YouTube/api%20key%20code.PNG)
+<br>
+
+<p> We designed the HTML page for youtube in such a way that , it has a search box and button called Search Videos for searching the videos with the key word.</p>
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/Lab%20Assignments/Lab%202/Documentation/YouTube/Html%20page%20for%20youtube.PNG)
+<br>
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/Lab%20Assignments/Lab%202/Documentation/YouTube/Youtube%20Main%20page.png)
+
+<br>
+
+**Handler Function:**
+
+<p> What happens over here is, whenever we are calling the API, we store the results in a "$scope" variable. Simply as try and catch we use success function. If at all the API is returning any results, what we should do. Since we will be having multiple YouTube videos, and each video will be associated with an unique video id. We take that video id and push all the relevant results which we got from searching the key word in to an array and display that array in the html page using "ng-repeat" command and we use "ng-bind" for holding the values of the videos.
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/Lab%20Assignments/Lab%202/Documentation/YouTube/handler%20function.PNG)
+
+**Output:**
+
+<p> When we searched with a key word called java script, we got the videos related to javascript, simply speaking the results which are being displayed are the videos which are trending </p>
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/Lab%20Assignments/Lab%202/Documentation/YouTube/Youtube%20Results.png)
 
 
