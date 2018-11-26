@@ -61,7 +61,7 @@ Once you click open, you can the new text appended in the new line.
 
 <br>
 
-[Mobile_ICP_4_Source_Code](https://github.com/PranoopMutha/WebMobileCC/tree/master/In%20Class%20Programming/Mobile%20-%20ICP4/source/CameraMapsApplication)
+**Source Code Link:**[Mobile_ICP_4_Source_Code](https://github.com/PranoopMutha/WebMobileCC/tree/master/In%20Class%20Programming/Mobile%20-%20ICP4/source/CameraMapsApplication)
 
 **References:**
 1. [Maps API Key ](https://console.cloud.google.com/apis/credentials?folder=&organizationId=&project=androidhardware-222119)
