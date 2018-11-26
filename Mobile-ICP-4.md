@@ -33,7 +33,33 @@ Team 6:
 
 ![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP4/documentation/file_save_code.JPG)
 
-**WorkFlow:**
+**_Location:_**
+
+It displays the current location of the user, with a customized marker.
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP4/documentation/Location_display_output.jpeg)
+
+**Audio:**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP4/documentation/audio_record_permission.jpeg)
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP4/documentation/media_permission.jpeg)
+
+**File Storage:**
+
+In the below screenshot, I have already tried writing hello to the file and saved it. Then I am trying to give some more text as input to the file.
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP4/documentation/file_storage_input_2.jpeg)
+
+Once you click save, it shows you a prompt at the screen below **"Saving to desired file location"**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP4/documentation/file_storing_to_app.jpeg)
+
+Once you click open, you can the new text appended in the new line.
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP4/documentation/file_storage_output_2.jpeg)
+
+
 
 
 
