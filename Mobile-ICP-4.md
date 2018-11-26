@@ -59,7 +59,14 @@ Once you click open, you can the new text appended in the new line.
 
 ![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP4/documentation/file_storage_output_2.jpeg)
 
+<br>
 
+[Mobile_ICP_4_Source_Code](https://github.com/PranoopMutha/WebMobileCC/tree/master/In%20Class%20Programming/Mobile%20-%20ICP4/source/CameraMapsApplication)
+
+**References:**
+1. [Maps API Key ](https://console.cloud.google.com/apis/credentials?folder=&organizationId=&project=androidhardware-222119)
+1. [https://www.youtube.com/watch?v=-eFoX4K59qM](Audio Recording and Storage)
+1. [https://stackoverflow.com/questions/44587187/android-how-to-write-a-file-to-internal-storage](File Writing)
 
 
 
