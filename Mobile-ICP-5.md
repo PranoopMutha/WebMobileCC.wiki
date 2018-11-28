@@ -94,12 +94,16 @@ The working or logic is similar to both of them. It is just, when we enter the d
 **<p>For the final step, once you are done saving, you can logout of the app to return to the Home Page.</p>**
 
 
-**ICP 5 Source Code Link:** [https://github.com/PranoopMutha/WebMobileCC/tree/master/In%20Class%20Programming/Mobile%20-%20ICP5/source/ICP_5](Click here for Source Code) 
+**ICP 5 Source Code Link:** 
 
-**References:**.
+[Click here for Source Code](https://github.com/PranoopMutha/WebMobileCC/tree/master/In%20Class%20Programming/Mobile%20-%20ICP5/source/ICP_5)
 
-1. [https://developer.android.com/training/data-storage/sqlite](Saving details to SQL Lite)
+**References:**
 
-1. [https://www.tutorialspoint.com/android/android_sqlite_database.htm](Android SQL Lite Intro)
 
-1. [https://console.firebase.google.com/project/fir-app-d1120/authentication/users](Fire Base Authentication)
+
+1. [Saving details to SQL Lite](https://developer.android.com/training/data-storage/sqlite)
+
+1. [Android SQL Lite Intro](https://www.tutorialspoint.com/android/android_sqlite_database.htm)
+
+1. [Fire Base Authentication](https://console.firebase.google.com/project/fir-app-d1120/authentication/users)
