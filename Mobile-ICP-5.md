@@ -12,7 +12,7 @@ Team 6:
 <hr>
 
 **Objective:**
-<p> In this ICP, we are being made to done some CRUD operations using SQLlite and login functionality with Firebase in Android. So, in the SQLLite the employee or user detail was taken and we need to perform a insert, update and delete operation using SQLLite. And coming to the firebase, the user needs to login using email and password. </p>
+<p> In this ICP, we have done some CRUD operations using SQLlite and login functionality with Firebase in Android. So, in the SQLLite the employee or user detail was taken and we need to perform a insert, update and delete operation using SQLLite. And coming to the firebase, the user needs to login using email and password. </p>
 
 **Approach:**
 The working or logic is similar to both of them. It is just, when we enter the details, we retrieve it through id and validate them if needed, or else just set them to the variable and set it to the database fields and commit them.
