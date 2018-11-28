@@ -14,5 +14,52 @@ Team 6:
 **Objective:**
 <p> In this ICP, we are being made to done some CRUD operations using SQLlite and login functionality with Firebase in Android. So, in the SQLLite the employee or user detail was taken and we need to perform a insert, update and delete operation using SQLLite. And coming to the firebase, the user needs to login using email and password. </p>
 
+**Approach:**
+
+**SQL Lite:**
+
+<p>Here, We have taken a simple example of user name and contact. So, when we run the application, </p>
+
+* It opens the home page with a "+" icon to the right end of the page. Once you click the "+" icon, the main page appears asking to enter the name of the user and his contact number. 
+* You have save, edit and delete options. So once you enter the details and click on Save, it directs to a page where you can see all the contact details of all the users and prompts the user with confirmation message "Inserted details successfully". 
+* If any time, you want to edit, you need to just click on the user and it redirects to the page where you have entered the details. There you change the details and click on edit. It gives a prompt saying "Edited details successfully". 
+* -If at all you want to delete the contact permanently, you can delete the button by clicking the delete button.
+
+
+**Fire Base:**
+<p> For this part, we need to make a single login application using email and password. This part is bit simple than the SQL Lite as it doesn't need much configuration or coding part. We need to just create a application in fire base and give the package name that you are using in your project. Then when you create, it gives you a json file which you need to add in the app folder. Then the fire base itself verifies for the successful connection. Once we create a successful connection, we need to create a schema and database so that we can save the user details after logging in. For the email, we need to go to authentication tab and enable the email for our project. The fire base gives and API key which we need to place in the Manifest file for authorization. </p>
+
+
+**Workflow:**
+
+**<p>This is how the home page looks, when we run the app for SQL Lite.</p>**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/sql%20lite/welcome%20page.jpeg)
+
+**<p>Once we click the button, it display the page to enter the details.</p>**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/sql%20lite/contact%20home%20page.jpeg)
+
+**<p>Next we fill up the details and we click add.</p>**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/sql%20lite/contact%20filled.jpeg)
+
+**<p>Editing the name - Changing name from Pranoop Mutha to Pranoop</p>**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/sql%20lite/editing%20the%20name%20filled.jpeg)
+
+**<p>Inserting new contact and showing the list of contacts</p>**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/sql%20lite/inserted%20new%20contact.jpeg)
+
+**<p>Page after deleting the contact</p>**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/sql%20lite/contact%20deleted.jpeg)
+
+<hr>
+<hr>
+<hr>
+
+
 
 
