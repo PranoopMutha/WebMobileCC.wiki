@@ -15,6 +15,7 @@ Team 6:
 <p> In this ICP, we are being made to done some CRUD operations using SQLlite and login functionality with Firebase in Android. So, in the SQLLite the employee or user detail was taken and we need to perform a insert, update and delete operation using SQLLite. And coming to the firebase, the user needs to login using email and password. </p>
 
 **Approach:**
+The working or logic is similar to both of them. It is just, when we enter the details, we retrieve it through id and validate them if needed, or else just set them to the variable and set it to the database fields and commit them.
 
 **SQL Lite:**
 
@@ -56,10 +57,39 @@ Team 6:
 
 ![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/sql%20lite/contact%20deleted.jpeg)
 
-<hr>
-<hr>
-<hr>
+
+***
+
+***
+
+**Fire Base:**
+
+**<p>This is how the home page looks, when we run the app for Fire Base.</p>**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/firebase/weclome%20page.jpeg)
+
+**<p>When you click the register button, it directs to the register page asking for name and contact details. Below are couple of examples</p>**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/firebase/registration%20fillede.jpeg)
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/firebase/registration%20filled%202.jpeg)
 
 
+**<p>If at all the user is already registered, it validates saying registration unsuccessful.</p>**
 
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/firebase/registration%20unsuccessful.jpeg)
+
+
+**<p>So once you give the right details and click register, the details will be sent to fire base and we can see the users info in the fire base.</p>**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/firebase/firebase%20users.JPG)
+
+**<p> When you click login, it directs you to the login page. If at all the login is not correct, it prompts you with an error</p>**
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/firebase/home%20page.jpeg)
+
+
+![](https://github.com/PranoopMutha/WebMobileCC/blob/master/In%20Class%20Programming/Mobile%20-%20ICP5/documentation/firebase/login%20validation.jpeg)
+
+**<p>For the final step, once you are done saving, you can logout of the app to return to the Home Page.</p>**
 
