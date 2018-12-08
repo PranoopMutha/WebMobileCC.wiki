@@ -1,4 +1,4 @@
-Web, Mobile and Cloud Computing - Lab 1
+Web, Mobile and Cloud Computing - Lab 4
 
 Team 6:
 <hr>
